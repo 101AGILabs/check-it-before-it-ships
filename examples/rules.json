@@ -1,0 +1,6 @@
+[
+  {"name": "no-discount-without-yes", "action": "hold",
+   "reason": "Discounts need a human yes first.", "contains": ["discount", "coupon"]},
+  {"name": "no-home-address", "action": "halt",
+   "reason": "A home address does not ship.", "regex": "\\b\\d{3,5} [A-Z][a-z]+ (St|Street|Ave|Avenue|Rd|Road)\\b"}
+]

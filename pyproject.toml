@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "check-it-before-it-ships"
+version = "0.1.0"
+description = "Plain configurable rules that check text and actions before they ship: allow, hold for a human, or halt, with a hash-chained log."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Anthony DeCicio", email = "101agilabs@gmail.com" }]
+keywords = ["verification", "rules", "audit-log", "safety-check"]
+
+[project.scripts]
+check-it = "check_it_before_it_ships.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["check_it_before_it_ships*"]
